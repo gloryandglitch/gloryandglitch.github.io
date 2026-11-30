@@ -319,7 +319,7 @@ dialog.player::backdrop{background:rgba(5,4,8,.88);backdrop-filter:blur(4px)}
 <h1 class="mark" id="mark"><span class="l1">GLORY</span><span class="l2" data-t="&amp; GLITCH">&amp; GLITCH</span></h1>
 <p class="tag"><strong>True stories of how gaming empires rise, fall and glitch.</strong> The consoles, studios and games that made or broke them, with the real numbers and the sources.</p>
 <div class="start">
-<button class="press" type="button" data-play="l73SnIlEcHY"><span class="blink" aria-hidden="true">&#9654;</span> PRESS START</button>
+<button class="press" type="button" data-play="7eYoIqQU6MM"><span class="blink" aria-hidden="true">&#9654;</span> PRESS START</button>
 <a class="ghost" href="#episodes">Choose a level</a>
 </div>
 </div>
@@ -350,10 +350,10 @@ dialog.player::backdrop{background:rgba(5,4,8,.88);backdrop-filter:blur(4px)}
 <div class="head"><div><h2>Choose your level</h2><p>Full episodes, about five minutes each. Pick one and it plays right here.</p></div><a class="more" href="https://www.youtube.com/@gloryandglitch/videos" target="_blank" rel="noopener">All videos on YouTube</a></div>
 <div class="levels">
 <div><div class="screen">
-<img id="scrImg" src="https://i.ytimg.com/vi/l73SnIlEcHY/maxresdefault.jpg" alt="" width="1280" height="720">
-<button class="playbig" type="button" id="scrPlay" data-play="l73SnIlEcHY" aria-label="Play GTA 6: The 13-Year, Billion-Dollar Bet"><span aria-hidden="true">&#9654;</span></button>
+<img id="scrImg" src="https://i.ytimg.com/vi/7eYoIqQU6MM/maxresdefault.jpg" alt="" width="1280" height="720">
+<button class="playbig" type="button" id="scrPlay" data-play="7eYoIqQU6MM" aria-label="Play Nintendo Sold 101 Million Wiis"><span aria-hidden="true">&#9654;</span></button>
 </div>
-<div class="cap"><h3 id="scrT">GTA 6: The 13-Year, Billion-Dollar Bet</h3><p id="scrD">Hacked, leaked and delayed twice. Thirteen years after GTA V, can GTA VI beat $1 billion in three days?</p></div>
+<div class="cap"><h3 id="scrT">Nintendo Sold 101 Million Wiis</h3><p id="scrD">In 2006, the Wii sold over 101 million units and beat Sony and Microsoft.</p></div>
 </div>
 <div>
 <ul class="list" role="listbox" aria-label="Episodes" id="lvlList"></ul>
@@ -449,6 +449,7 @@ dialog.player::backdrop{background:rgba(5,4,8,.88);backdrop-filter:blur(4px)}
 (function(){
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const EPS = [
+ {id:'7eYoIqQU6MM',n:22,s:"NINTENDO WII",t:"Nintendo Sold 101 Million Wiis",d:"In 2006, the Wii sold over 101 million units and beat Sony and Microsoft.",m:'3:56'},
  {id:'l73SnIlEcHY',n:21,s:'GTA 6',t:'GTA 6: The 13-Year, Billion-Dollar Bet',d:'Hacked, leaked and delayed twice. Thirteen years after GTA V, can GTA VI beat $1 billion in three days?',m:'4:15'},
  {id:'qQ3GQlqQAMc',n:20,s:'XBOX',t:'The History of Xbox',d:'In January 2000, Microsoft pitched Nintendo a deal. Nintendo laughed. So Microsoft built the Xbox.',m:'5:35'},
  {id:'0m3bngkHjUk',n:19,s:'DREAMCAST',t:'Why Did the Dreamcast Fail?',d:'Almost $98 million in a single day. Less than a year and a half later, Sega quit making consoles.',m:'5:55'},
@@ -485,7 +486,7 @@ const SHORTS = [
 ];
 /* NEXT: the next scheduled long episode, written by Tools site_sync from YouTube. null = none scheduled (timer hidden).
    t is only filled within 7 days of release; until then the level shows as ???. */
-const NEXT = {"n": 22, "at": "2026-11-29T17:00:00Z", "t": "Nintendo Sold 101 Million Wiis", "id": "7eYoIqQU6MM"};
+const NEXT = null;
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---- player ---- */
